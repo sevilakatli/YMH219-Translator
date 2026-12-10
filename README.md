@@ -32,4 +32,4 @@ Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevi kapsamında geliş
 ## Kurulum ve Çalıştırma Adımları
 1. Depoyu bilgisayarınıza indirin veya klonlayın:
    ```bash
-   git clone [https://github.com/sevilakatli/YMH219-Translator.git](https://github.com/sevilakatli/YMH219-Translator.git)
+   git clone https://github.com/sevilakatli/YMH219-Translator.git
