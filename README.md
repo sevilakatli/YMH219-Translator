@@ -21,7 +21,7 @@ Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevi kapsamında geliş
 * `Form1.resx` – Form kaynak dosyası
 * `CeviriServisi.cs` – Asenkron API istekleri ve yanıt çözümleme servisi
 * `CeviriYaniti.cs` – API JSON yanıt modeli
-* `ekranç1.png`, `ekranç2.png`, `ekranç3.png` – Uygulama ekran görüntüleri
+* `ekrantr1.png`, `ekrantr2.png`, `ekrantr3.png` – Uygulama ekran görüntüleri
 
 ## Uygulamanın Temel Özellikleri
 * Kaynak ve hedef dil seçimi ile metin girişi üzerinden çok dilli çeviri yapabilme.
