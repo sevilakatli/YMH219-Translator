@@ -33,3 +33,22 @@ Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevi kapsamında geliş
 1. Depoyu bilgisayarınıza indirin veya klonlayın:
    ```bash
    git clone https://github.com/sevilakatli/YMH219-Translator.git
+2. YMH219-Translator.csproj dosyasını Visual Studio ile açın.
+3. Gerekli bağımlılıkların/derleme dosyalarının hazırlanmasını bekleyin (bin/, obj/, .vs/ klasörleri .gitignore ile repoya dahil edilmemiştir).
+4. Uygulamayı Visual Studio üzerinden Start / Başlat (F5) ile çalıştırın.
+
+## Ekran Görüntüleri
+
+### Ekran Görüntüsü 1
+![Ekran Görüntüsü 1](ekrantr1.png)
+
+### Ekran Görüntüsü 2
+![Ekran Görüntüsü 2](ekrantr2.png)
+
+### Ekran Görüntüsü 3
+![Ekran Görüntüsü 3](ekrantr3.png)
+
+## Bilinen Sınırlamalar ve Geliştirme Notları
+* Uygulamanın çalışması için aktif internet bağlantısı gereklidir.
+* MyMemory çeviri servisinin ücretsiz kullanım sınırlarına (günlük/istek başı limit veya sunucu yoğunluğu) bağlı olarak gecikmeler veya sınır uyarıları görülebilir.
+* İleride çeviri geçmişini listeleme/dosyaya kaydetme veya çevrilen metni sesli okutma gibi geliştirmeler eklenebilir.
